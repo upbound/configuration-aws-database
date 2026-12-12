@@ -38,16 +38,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "configuration-aws-database-mariadb"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "configuration-aws-database-mariadb"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {
@@ -88,16 +78,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "configuration-aws-database-mariadb"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "configuration-aws-database-mariadb"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {
@@ -131,7 +111,7 @@ _items = [
                     spec = {
                         parameters = {
                             engine = "postgres"
-                            engineVersion = "13.18"
+                            engineVersion = "18"
                             networkRef = {
                                 id = "configuration-aws-database"
                             }
@@ -153,16 +133,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "configuration-aws-database-postgres"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "configuration-aws-database-postgres"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {
@@ -172,7 +142,7 @@ _items = [
                                 matchControllerRef = True
                             }
                             engine = "postgres"
-                            engineVersion = "13.18"
+                            engineVersion = "18"
                             instanceClass = "db.t3.micro"
                             passwordSecretRef = {
                                 key = "password"
@@ -202,16 +172,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "configuration-aws-database-postgres"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "configuration-aws-database-postgres"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {

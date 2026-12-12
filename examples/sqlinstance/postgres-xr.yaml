@@ -7,7 +7,7 @@ spec:
   parameters:
     region: us-west-2
     engine: postgres
-    engineVersion: "13.18"
+    engineVersion: "18"
     storageGB: 5
     passwordSecretRef:
       name: psqlsecret
