@@ -2,7 +2,6 @@ import models.io.upbound.awsm.rds.v1beta1 as rdsv1beta1
 import models.io.upbound.platform.aws.v1alpha1 as awsv1alpha1
 import models.k8s.apimachinery.pkg.apis.meta.v1 as metav1
 
-
 oxr = option("params").oxr # observed composite resource
 _ocds = option("params").ocds # observed composed resources
 _dxr = option("params").dxr # desired composite resource
@@ -70,6 +69,5 @@ _items = [
             }
         }
     }
-
 ]
 items = _items
