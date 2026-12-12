@@ -33,8 +33,8 @@ part of this configuration's interface; consumers can rely on it.
 
 The Secret is written by the RDS managed resource the composition creates, so
 it appears once that instance is available — roughly ten minutes after the
-`SQLInstance` is applied. A workload can reference it before then; pods wait in
-`CreateContainerConfigError` and start on kubelet's own retry once it exists.
+`SQLInstance` is applied. A workload can reference it before then and starts
+once it exists.
 
 Note that a `SQLInstance` does **not** publish Crossplane connection details of
 its own. It is a namespaced `apiextensions.crossplane.io/v2` composite, and
