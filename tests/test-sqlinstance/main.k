@@ -111,7 +111,7 @@ _items = [
                     spec = {
                         parameters = {
                             engine = "postgres"
-                            engineVersion = "13.18"
+                            engineVersion = "18"
                             networkRef = {
                                 id = "configuration-aws-database"
                             }
@@ -142,7 +142,7 @@ _items = [
                                 matchControllerRef = True
                             }
                             engine = "postgres"
-                            engineVersion = "13.18"
+                            engineVersion = "18"
                             instanceClass = "db.t3.micro"
                             passwordSecretRef = {
                                 key = "password"
